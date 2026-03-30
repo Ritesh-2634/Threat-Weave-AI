@@ -1,0 +1,7 @@
+flask
+flask-cors
+pymongo
+neo4j
+google-generativeai
+python-dotenv
+PyJWT
